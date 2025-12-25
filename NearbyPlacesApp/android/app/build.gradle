@@ -1,0 +1,29 @@
+apply plugin: "com.android.application"
+apply plugin: "org.jetbrains.kotlin.android"
+
+android {
+    namespace "com.nearbyplacesapp"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.nearbyplacesapp"
+        minSdk 29   // Android 10
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+}
+
+dependencies {
+    implementation "androidx.core:core-ktx:1.12.0"
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4"
+    implementation "androidx.lifecycle:lifecycle-livedata-ktx:2.8.4"
+}
+
+
+android {
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+}
+
